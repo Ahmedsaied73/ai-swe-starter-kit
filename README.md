@@ -1,6 +1,6 @@
 # Production AI-Assisted SWE Starter Kit
 
-**Curated by [Ahmed O. Saied](https://www.linkedin.com/in/theahmedsaied/)** · [GitHub (@Ahmedsaied73)](https://github.com/Ahmedsaied73) · [LinkedIn](https://www.linkedin.com/in/theahmedsaied/) · [Repository](https://github.com/Ahmedsaied73/ai-swe-starter-kit)
+**Curated by [Ahmed O. Saied](https://www.linkedin.com/in/theahmedsaied/)** · [GitHub (@Ahmedsaied73)](https://github.com/Ahmedsaied73) · [LinkedIn](https://www.linkedin.com/in/theahmedsaied/) · [How & When to Use Every File (`HOW-TO-USE.md`)](./HOW-TO-USE.md)
 
 > **Philosophy (5 Lines)**
 > 1. Code is the tool; software engineering is your job.
@@ -64,6 +64,8 @@ STAGE 04: HUMAN OWNERSHIP ("You Own It" Pre-Merge Gate)
 ```text
 ai-swe-starter-kit/
 ├── README.md                                 # Quick-start, skill ecosystem map & scorecard
+├── HOW-TO-USE.md                             # Scenario matrix + how & when to use every file/skill
+├── setup.mjs                                 # Zero-dependency cross-platform installer CLI
 ├── AGENTS.md                                 # Master AI rules, guardrails & skill routing
 ├── CLAUDE.md                                 # Thin pointer for Claude Code compatibility
 ├── LICENSE                                   # MIT License + bundled upstream skill notices
@@ -138,8 +140,10 @@ cd .agents/skills/playwright-skill && npm run setup
 
 ## 15-Minute Adoption Checklist
 
-- [ ] **Minute 0–3:** Copy `AGENTS.md`, `CLAUDE.md`, `docs/`, and `templates/` into your repository root.
-- [ ] **Minute 3–6:** Copy `skills/*` into `.agents/skills/` (and symlink `.claude/skills/` or `.cursor/skills/` if needed).
+> **Fastest Install (10 Seconds):** Run `node setup.mjs /path/to/your-repo` (or `--tool claude|cursor|copilot|codex`). See **[HOW-TO-USE.md](./HOW-TO-USE.md)** for full CLI flags, copy-paste starter prompts, and a breakdown of when to use each doc, template, and skill.
+
+- [ ] **Minute 0–3:** Run `node setup.mjs /path/to/your-repo` (or manually copy `AGENTS.md`, `CLAUDE.md`, `docs/`, `templates/`, and `skills/`).
+- [ ] **Minute 3–6:** Verify your tool's skills folder (`.claude/skills/`, `.cursor/skills/`, `.github/skills/`, or `.agents/skills/`) is populated.
 - [ ] **Minute 6–10:** Replace every `[REPLACE]` placeholder in `AGENTS.md` and `docs/architecture.md` with your exact stack, port numbers, and `lint` / `typecheck` / `test` / `build` commands.
 - [ ] **Minute 10–13:** Verify your static & test commands actually run from the terminal (`npm run lint`, `npm test`, `npm run build` or your language equivalents).
 - [ ] **Minute 13–15:** Run your first non-trivial task by telling your agent: *"Follow `AGENTS.md` and `swe-workflow` to research and `/grill-me` on `<feature>` before planning."*
